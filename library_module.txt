@@ -1,0 +1,3 @@
+Module: Library Management
+Version: 1.0
+Initial Design: Books, Users, Transactions.

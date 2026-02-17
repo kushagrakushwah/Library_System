@@ -4,3 +4,4 @@ Initial Design: Books, Users, Transactions.
 
 Database Schema: MySQL (Tables: Books, Members)
 Error Handling: Try-Catch blocks for transaction failures.
+Feature: Overdue Fine =  per day

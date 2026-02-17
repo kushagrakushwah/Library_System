@@ -4,4 +4,5 @@ Initial Design: Books, Users, Transactions.
 
 Database Schema: MySQL (Tables: Books, Members)
 Error Handling: Try-Catch blocks for transaction failures.
-Optimization: Added Indexing for fast Book Search
+Optimization: Added Indexing for fast Book Sear
+Feature: Overdue Fine =  per day
